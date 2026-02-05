@@ -1,0 +1,36 @@
+<div class="page-wrapper">
+  <header class="hero-mini">
+    <div class="hero-content">
+      <h1 class="glow-text-mini">{{ 'About Our Portal' | uppercase }}</h1>
+      <div class="divider"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="info-section">
+      <p class="lead-text">
+        The Community Help Desk Portal was designed to streamline communication
+        between residents and service providers through modern digital solutions.
+      </p>
+
+      <div class="status-card">
+        <div class="card-accent"></div>
+        <div class="status-content">
+          <h3>System Snapshot</h3>
+          <div class="status-row">
+            <span>Last Updated:</span>
+            <strong>{{ today | date:'fullDate' }}</strong>
+          </div>
+          <div class="status-row">
+            <span>Timestamp:</span>
+            <strong>{{ today | date:'shortTime' }}</strong>
+          </div>
+          <div class="status-row">
+            <span>Region:</span>
+            <span class="region-badge">North America Central</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

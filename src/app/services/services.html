@@ -1,0 +1,49 @@
+<div class="page-wrapper">
+  <header class="hero-mini">
+    <div class="hero-content">
+      <h1 class="glow-text-mini">{{ 'Service Directory' | uppercase }}</h1>
+      <div class="divider"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="search-area">
+      <div class="search-box">
+        <i class="search-icon">🔍</i>
+        <input
+          type="text"
+          placeholder="Search service catalog by title or description..."
+          (input)="updateSearch($event)"
+          class="search-bar"
+        />
+      </div>
+    </div>
+
+    <div *ngIf="!(filtered$ | async)" class="state-container">
+      <div class="loader"></div>
+      <p>Fetching service records...</p>
+    </div>
+
+    <div *ngIf="filtered$ | async as posts">
+      <div *ngIf="posts.length === 0" class="state-container error-state">
+        <p>No records found matching your current search criteria.</p>
+        <button (click)="search$.next('')" class="btn-reset">Clear Search</button>
+      </div>
+
+      <div class="grid">
+        <div *ngFor="let post of posts" class="service-card">
+          <div class="card-accent"></div>
+          <div class="card-body">
+            <span class="id-badge">ID: #{{ post.id }}</span>
+            <h3>{{ post.title | titlecase }}</h3>
+            <p>{{ post.body | truncate:90 }}</p>
+            <div class="card-footer">
+              <span class="status-dot"></span>
+              <span class="availability">Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

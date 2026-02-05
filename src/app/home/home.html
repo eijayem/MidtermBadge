@@ -1,0 +1,30 @@
+<div class="page-wrapper">
+  <header class="hero">
+    <div class="hero-content">
+      <span class="system-status">System Status: Online</span>
+      <h1>Help Desk Portal</h1>
+      <p>Community updates & instant service support.</p>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="section-header">
+      <h2 class="glow-text">Latest Updates</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="card-stack">
+      <div *ngFor="let post of latestPosts$ | async; let i = index" class="glass-card">
+        <div class="card-accent"></div>
+        <div class="card-body">
+          <span class="post-id">ENTRY #00{{ i + 1 }}</span>
+          <h4>{{ post.title | uppercase }}</h4>
+          <div class="card-actions">
+            <span class="tag">Official Announcement</span>
+            <button class="action-link">Read Entry →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

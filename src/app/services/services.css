@@ -1,0 +1,177 @@
+:host {
+  --primary-maroon: #800000;
+  --dark-maroon: #4a0000;
+  --accent-gold: #d4af37;
+  --bg-color: #fdfbf9;
+  display: block;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-mini {
+  background: linear-gradient(135deg, var(--dark-maroon) 0%, var(--primary-maroon) 100%);
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 5px solid var(--accent-gold);
+  color: white;
+}
+
+.glow-text-mini {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.divider {
+  width: 40px;
+  height: 4px;
+  background: var(--accent-gold);
+  margin: 10px auto 0;
+}
+
+.content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.search-area {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-box {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 2px solid #eee;
+  border-radius: 50px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: var(--primary-maroon);
+  box-shadow: 0 4px 15px rgba(128, 0, 0, 0.1);
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-style: normal;
+  color: #999;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(128, 0, 0, 0.1);
+}
+
+.card-accent {
+  width: 6px;
+  background: var(--primary-maroon);
+}
+
+.card-body {
+  padding: 25px;
+  flex: 1;
+}
+
+.id-badge {
+  color: var(--primary-maroon);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.service-card h3 {
+  margin: 10px 0;
+  color: #222;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.service-card p {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.card-footer {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 15px;
+  border-top: 1px solid #f9f9f9;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #10b981;
+  border-radius: 50%;
+}
+
+.availability {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #10b981;
+  text-transform: uppercase;
+}
+
+.state-container {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #888;
+}
+
+.error-state p {
+  color: var(--primary-maroon);
+  font-weight: 600;
+}
+
+.btn-reset {
+  margin-top: 15px;
+  background: none;
+  border: 1px solid var(--primary-maroon);
+  color: var(--primary-maroon);
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-reset:hover {
+  background: var(--primary-maroon);
+  color: white;
+}

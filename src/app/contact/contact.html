@@ -1,0 +1,52 @@
+<div class="page-wrapper">
+  <header class="hero-mini">
+    <div class="hero-content">
+      <h1 class="glow-text-mini">{{ 'Contact Support' | uppercase }}</h1>
+      <div class="divider"></div>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="contact-layout">
+      <div class="form-side">
+        <h3 class="side-title">Submit a Request</h3>
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" [(ngModel)]="userName" placeholder="e.g. John Doe" />
+        </div>
+
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" [(ngModel)]="email" placeholder="john@example.com" />
+        </div>
+
+        <div class="field">
+          <label>Message</label>
+          <textarea [(ngModel)]="message" rows="5" placeholder="How can we help you today?"></textarea>
+        </div>
+
+        <button class="btn-submit" (click)="submitForm()">Submit Request</button>
+      </div>
+
+      <div class="preview-side">
+        <h3 class="side-title">Live Form Preview</h3>
+        <div class="preview-box">
+          <div class="preview-header">
+            <span class="badge">Draft Mode</span>
+          </div>
+          <div class="preview-body">
+            <p><strong>Name:</strong> {{ userName | uppercase }}</p>
+            <p><strong>Email:</strong> {{ email | lowercase }}</p>
+            <div class="msg-preview">
+              <strong>Message Snippet:</strong>
+              <p>{{ message | truncate:50 }}</p>
+            </div>
+          </div>
+          <div class="preview-footer">
+            <small>Portal Version 21.1.2</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

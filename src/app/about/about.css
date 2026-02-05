@@ -1,0 +1,108 @@
+:host {
+  --primary-maroon: #800000;
+  --dark-maroon: #4a0000;
+  --accent-gold: #d4af37;
+  --bg-color: #fdfbf9;
+  display: block;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Matching the Home Page Hero Style */
+.hero-mini {
+  background: linear-gradient(135deg, var(--dark-maroon) 0%, var(--primary-maroon) 100%);
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 5px solid var(--accent-gold);
+  color: white;
+}
+
+.glow-text-mini {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.divider {
+  width: 40px;
+  height: 4px;
+  background: var(--accent-gold);
+  margin: 10px auto 0;
+}
+
+/* Content Layout */
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.lead-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 30px;
+  padding-left: 10px; /* Consistency with Home page padding */
+  border-left: 3px solid #eee;
+}
+
+/* Modern Status Card */
+.status-card {
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #efebe9;
+  margin-top: 40px;
+}
+
+.card-accent {
+  width: 6px;
+  background: var(--primary-maroon);
+}
+
+.status-content {
+  padding: 25px;
+  width: 100%;
+}
+
+.status-content h3 {
+  color: var(--dark-maroon);
+  margin-top: 0;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #fafafa;
+  font-size: 0.95rem;
+}
+
+.status-row:last-child {
+  border-bottom: none;
+}
+
+.status-row span {
+  color: #666;
+}
+
+.status-row strong {
+  color: var(--primary-maroon);
+}
+
+.region-badge {
+  background: rgba(128, 0, 0, 0.05);
+  color: var(--primary-maroon);
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  border: 1px solid rgba(128, 0, 0, 0.1);
+}
